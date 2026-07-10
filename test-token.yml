@@ -1,0 +1,17 @@
+config:
+  target: "https://cursotesting.com.ar:3000"
+  phases:
+    - duration: 10
+      arrivalRate: 10
+    - duration: 5
+      arrivalRate: 5
+
+scenarios:
+  - flow:
+      - post:
+          url: "/token"
+          json:
+            username: "institutoweb"
+            password: "cursoperformance"
+          expect:
+            - statusCode: 200
